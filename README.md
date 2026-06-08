@@ -201,5 +201,5 @@ O usuário pode interagir com o aplicativo por meio de botões, filtro de busca 
 
 O projeto foi separado em pacotes de responsabilidade simples: model, repository, navigation, ui/components e ui/screens.
 
-O app utiliza estados simples com remember e mutableStateOf, conforme estudado em aula.
+
 
