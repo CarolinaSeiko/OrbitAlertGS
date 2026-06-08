@@ -12,8 +12,6 @@ O OrbitAlert é um aplicativo Android desenvolvido em Kotlin com Jetpack Compose
 
 O objetivo do aplicativo é simular uma solução de monitoramento climático e ambiental, permitindo que o usuário visualize regiões brasileiras, estados monitorados e possíveis eventos de risco, como chuvas intensas, queimadas, seca, calor, tempestades e enchentes.
 
-O projeto foi baseado na proposta original feita em Flutter, mas reconstruído em Kotlin utilizando os conceitos estudados em aula.
-
 ## Tema da solução
 
 O tema do projeto está relacionado ao monitoramento de riscos climáticos e ambientais.
@@ -41,15 +39,25 @@ Navegação funcional entre as telas.
 
 
 | Introdução | ![](images/IntroScreen.png) |
+
 | Splash 1 | ![](images/Splash1.png) |
+
 | Splash 2 | ![](images/Splash2.png) |
+
 | Splash 3 | ![](images/splash3.png) |
+
 | Login | ![](images/loginScreen.png) |
+
 | Home | ![](images/homeScreen_.png) |
+
 | Lista de Regiões | ![](images/RegiãoScreenList.png) |
+
 | Filtro | ![](images/Filtro.png) |
+
 | Detalhe da Região | ![](images/RegiaoDetailScreen.png) |
+
 | Detalhe do Estado | ![](images/EstadoDetailScreen.png) |
+
 | Sobre | ![](images/AboutScreen.png) |
 ## Fluxo de telas
 
@@ -195,16 +203,3 @@ O projeto foi separado em pacotes de responsabilidade simples: model, repository
 
 O app utiliza estados simples com remember e mutableStateOf, conforme estudado em aula.
 
-## Como executar o projeto
-
-Abrir o projeto no Android Studio.
-Aguardar o Gradle sincronizar.
-Selecionar um emulador ou dispositivo Android.
-Clicar em Run.
-Navegar pelo aplicativo a partir da tela Splash.
-
-## Observação
-
-O aplicativo foi desenvolvido com base nos conceitos estudados em aula, utilizando Kotlin, Jetpack Compose, componentes reutilizáveis, listas mockadas, estados simples e navegação entre telas.
-
-A proposta foi manter a estrutura simples e compatível com o conteúdo apresentado pelo professor, adaptando o projeto original em Flutter para Kotlin.
