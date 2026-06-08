@@ -48,7 +48,7 @@ Navegação funcional entre as telas.
 
 | Login | ![](images/loginScreen.png) |
 
-| Home | ![](images/homeScreen_.png) |
+| Home | ![](images/homeScreen%20.png) |
 
 | Lista de Regiões | ![](images/RegiãoScreenList.png) |
 
